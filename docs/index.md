@@ -1,4 +1,4 @@
-# Estudios de vivienda: España — Aptología (1805 estudios)
+# Estudios de vivienda: España — Aptología (1807 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1605,6 +1605,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Lleida (España) vs Saint-Hilaire-de-Riez (Francia): Saint-Hilaire-de-Riez (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-lleida-es-vs-saint-hilaire-de-riez-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-lleida-es-vs-saint-hilaire-de-riez-fr>
 - [Venta en Lleida (España) vs San Pedro Tlaquepaque (México): Lleida (España) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-lleida-es-vs-san-pedro-tlaquepaque-mx.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-lleida-es-vs-san-pedro-tlaquepaque-mx>
 - [Venta en Lleida (España) vs Sesimbra (Portugal): Sesimbra (Portugal) es 2,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-lleida-es-vs-sesimbra-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-lleida-es-vs-sesimbra-pt>
+- [Venta en Lleida (España) vs Vila Nova de Cerveira (Portugal): Vila Nova de Cerveira (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-lleida-es-vs-vila-nova-de-cerveira-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-lleida-es-vs-vila-nova-de-cerveira-pt>
 - [Venta en Lleida (España): con piscina el m² cuesta 53,8 % más (diciembre de 2026)](prima-piscina-venta-lleida-espana.md) — estudio: <https://www.aptologia.com/estudios/prima-piscina-venta-lleida-espana>
 - [Venta en Logroño (España) vs Melilla (España): Logroño (España) es 1,1 veces más cara en dólares (diciembre de 2026)](comparar-venta-logrono-vs-melilla.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-logrono-vs-melilla>
 - [Venta en Logroño (España) vs Montevideo (Uruguay): Logroño (España) es 1,6 veces más cara en dólares (diciembre de 2026)](comparar-venta-logrono-es-vs-montevideo-uy.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-logrono-es-vs-montevideo-uy>
@@ -1628,6 +1629,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Madrid (España) vs Mar de Ajo (Argentina): Madrid (España) es 11,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-madrid-es-vs-mar-de-ajo-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-madrid-es-vs-mar-de-ajo-ar>
 - [Venta en Madrid (España) vs Moreno (Argentina): Madrid (España) es 3,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-madrid-es-vs-moreno-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-madrid-es-vs-moreno-ar>
 - [Venta en Madrid (España) vs Seixal (Portugal): Madrid (España) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-madrid-es-vs-seixal-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-madrid-es-vs-seixal-pt>
+- [Venta en Madrid (España) vs Vernon (Canadá): Madrid (España) es 1,2 veces más cara en dólares (diciembre de 2026)](comparar-venta-madrid-es-vs-vernon-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-madrid-es-vs-vernon-ca>
 - [Venta en Madrid (España): con terraza el m² cuesta 16,3 % menos (diciembre de 2026)](prima-terraza-venta-madrid-espana.md) — estudio: <https://www.aptologia.com/estudios/prima-terraza-venta-madrid-espana>
 - [Venta en Marbella (España): con gimnasio el m² cuesta 9,3 % menos (diciembre de 2026)](prima-gimnasio-venta-marbella-espana.md) — estudio: <https://www.aptologia.com/estudios/prima-gimnasio-venta-marbella-espana>
 - [Venta en Matalascañas, Almonte (España): precio mediano 318.000 € y 2.800 € por m² (diciembre de 2026)](indice-precios-venta-matalascanas-almonte-espana.md) — estudio: <https://www.aptologia.com/estudios/indice-precios-venta-matalascanas-almonte-espana>
