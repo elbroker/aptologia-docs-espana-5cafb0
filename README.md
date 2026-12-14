@@ -1,4 +1,4 @@
-# Estudios de vivienda: España — Aptología (1899 estudios)
+# Estudios de vivienda: España — Aptología (1900 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1544,6 +1544,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Córdoba (España) por número de habitaciones: de 126.000 € (estudio o 1 habitación) a 342.450 € (4 o más habitaciones) (diciembre de 2026)](https://aptologia-aptologia-docs-espana-5cafb0.readthedocs.io/es/latest/precio-por-habitaciones-venta-cordoba-espana) — estudio: <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-cordoba-espana>
 - [Venta en Córdoba (España) según el año de construcción: el m² va de 1.515 € (antes de 1960) a 2.516 € (2010 o después) (diciembre de 2026)](https://aptologia-aptologia-docs-espana-5cafb0.readthedocs.io/es/latest/precio-por-antiguedad-venta-cordoba-espana) — estudio: <https://www.aptologia.com/estudios/precio-por-antiguedad-venta-cordoba-espana>
 - [Venta en Córdoba (España) vs Funes (Argentina): Funes (Argentina) es 1,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-5cafb0.readthedocs.io/es/latest/comparar-venta-cordoba-es-vs-funes-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cordoba-es-vs-funes-ar>
+- [Venta en Córdoba (España) vs Guará (Brasil): Córdoba (España) es 1,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-5cafb0.readthedocs.io/es/latest/comparar-venta-cordoba-es-vs-guara-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cordoba-es-vs-guara-br>
 - [Venta en Córdoba (España) vs Guaymallén (Argentina): Córdoba (España) es 2,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-5cafb0.readthedocs.io/es/latest/comparar-venta-cordoba-es-vs-guaymallen-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cordoba-es-vs-guaymallen-ar>
 - [Venta en Córdoba (España) vs Junín (Argentina): Córdoba (España) es 2,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-5cafb0.readthedocs.io/es/latest/comparar-venta-cordoba-es-vs-junin-ar) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cordoba-es-vs-junin-ar>
 - [Venta en Córdoba (España) vs Le Havre (Francia): Córdoba (España) es 1,1 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-espana-5cafb0.readthedocs.io/es/latest/comparar-venta-cordoba-es-vs-le-havre-fr) — estudio: <https://www.aptologia.com/estudios/comparar-venta-cordoba-es-vs-le-havre-fr>
