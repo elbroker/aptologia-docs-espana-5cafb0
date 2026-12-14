@@ -1,4 +1,4 @@
-# Estudios de vivienda: España — Aptología (1898 estudios)
+# Estudios de vivienda: España — Aptología (1899 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1591,6 +1591,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Gijón (España) vs Melilla (España): Gijón (España) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-gijon-vs-melilla.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-gijon-vs-melilla>
 - [Venta en Gijón (España) vs Rio de Janeiro (Brasil): Rio de Janeiro (Brasil) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-gijon-es-vs-rio-de-janeiro-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-gijon-es-vs-rio-de-janeiro-br>
 - [Venta en Gijón (España) vs Saint-Cyprien (Francia): Gijón (España) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-gijon-es-vs-saint-cyprien-fr.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-gijon-es-vs-saint-cyprien-fr>
+- [Venta en Gijón (España) vs Santa Cruz (Portugal): Santa Cruz (Portugal) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-gijon-es-vs-santa-cruz-de-la-sierra-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-gijon-es-vs-santa-cruz-de-la-sierra-pt>
 - [Venta en Gijón (España) vs Valparaíso (Chile): Gijón (España) es 2,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-gijon-es-vs-valparaiso-cl.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-gijon-es-vs-valparaiso-cl>
 - [Venta en Gijón (España) vs Vitoria - Gasteiz (España): Vitoria - Gasteiz (España) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-gijon-vs-vitoria-gasteiz.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-gijon-vs-vitoria-gasteiz>
 - [Venta en Gijón (España): con terraza el m² cuesta 11,0 % más (diciembre de 2026)](prima-terraza-venta-gijon-espana.md) — estudio: <https://www.aptologia.com/estudios/prima-terraza-venta-gijon-espana>
